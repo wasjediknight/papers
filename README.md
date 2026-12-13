@@ -36,6 +36,18 @@ python -P extrair_codificar.py docs txt
 The scripts only *retrieve* passages; every code in `coding_sheet.csv` was assigned by
 reading the documents. PNCP rate-limits requests (HTTP 429); the downloader retries.
 
+## Coding validation
+
+To assess coding reliability, two additional coders independently code four nominal
+variables (compensation family, AI role, regulation of the supplier's AI tools, fixed
+productivity baseline) for all 34 contracts, without access to the reference coding.
+The codebook (`validation/GUIA_CODIFICACAO.md`, in Portuguese) defines each category
+and the precedence rules. Agreement among the three coders is computed with
+`validation/fleiss_kappa.py` (Fleiss' kappa and percentage agreement per variable;
+for a variable with a single observed category, only percentage agreement is reported).
+Kappa values are reported before consensus; the consensus coding will replace
+`coding_sheet.csv` once validation is complete.
+
 ## Coding-sheet dictionary
 
 | Column | Meaning |
