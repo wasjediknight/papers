@@ -56,5 +56,6 @@ reading the documents. PNCP rate-limits requests (HTTP 429); the downloader retr
 | `texto_chars` | Characters of extracted text. |
 | `obs` | Coder notes. |
 
-Seven image-only PDFs could not be read (six signed contract instruments and one tender
-notice); they appear in the inventory with near-zero characters.
+Seven image-only PDFs (six signed contract instruments and one tender notice, 197 pages)
+have no text layer and appear in the inventory with near-zero characters; they were read
+with optical character recognition (Windows OCR, Portuguese) before coding.
